@@ -1,0 +1,6 @@
+NEON CITY - Cloudflare Workers (static assets) deploy
+1) Open wrangler.jsonc and set "name" to your EXISTING Worker name (keeps the same workers.dev link).
+2) npx wrangler deploy      (uploads ./public)
+   or Cloudflare dashboard > your Worker > upload the contents of ./public
+3) PWABuilder: paste your workers.dev URL at pwabuilder.com > Package for stores > Android.
+Orientation is "portrait" in public/manifest.json - change to "any" if you want landscape allowed.

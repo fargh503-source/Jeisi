@@ -1,0 +1,8 @@
+{
+  // IMPORTANT: set "name" to the name of your EXISTING Worker so the same https://<name>.<account>.workers.dev link is kept.
+  "name": "neon-city",
+  "compatibility_date": "2025-01-01",
+  "assets": {
+    "directory": "./public"
+  }
+}
